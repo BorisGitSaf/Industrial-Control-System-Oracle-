@@ -1,0 +1,12 @@
+body.light {
+  background-color: #fff;
+  color: #000;
+}
+
+.header, .footer, .sidebar {
+  background-color: #eee;
+}
+
+a, .btn {
+  color: #000;
+}
